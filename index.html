@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jo Sushi | Acqui Terme — All You Can Eat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════ NAVIGAZIONE ═══════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-jo">JO</span><span class="logo-sushi">SUSHI</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#galleria">Galleria</a></li>
+        <li><a href="#contatti">Contatti</a></li>
+        <li><a href="#contatti" class="nav-cta">Prenota ora</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════ HERO ═══════════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="hero-particles">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-label reveal">— Acqui Terme, Piemonte —</p>
+      <h1 class="hero-title reveal">
+        L'arte del sushi<br /><em>al suo apice</em>
+      </h1>
+      <p class="hero-sub reveal">
+        Pesce freschissimo, tradizione giapponese autentica<br />
+        e un'esperienza All You Can Eat senza compromessi.
+      </p>
+      <div class="hero-cta-group reveal">
+        <a href="#menu" class="btn btn-gold">Scopri il menu</a>
+        <a href="#contatti" class="btn btn-outline">Prenota un tavolo</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scorri</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ STRIP VALORI ═══════════════════════ -->
+  <section class="strip-values">
+    <div class="container">
+      <div class="strip-grid">
+        <div class="strip-item">
+          <span class="strip-icon">✦</span>
+          <p>Pesce fresco ogni giorno</p>
+        </div>
+        <div class="strip-item">
+          <span class="strip-icon">✦</span>
+          <p>Oltre 80 specialità</p>
+        </div>
+        <div class="strip-item">
+          <span class="strip-icon">✦</span>
+          <p>Chef giapponese</p>
+        </div>
+        <div class="strip-item">
+          <span class="strip-icon">✦</span>
+          <p>Atmosfera esclusiva</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CHI SIAMO ═══════════════════════ -->
+  <section class="about">
+    <div class="container about-grid">
+      <div class="about-img-wrap">
+        <div class="about-img-placeholder">
+          <span class="placeholder-label">Foto Locale</span>
+          <div class="img-deco"></div>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="section-tag">La nostra storia</p>
+        <h2 class="section-title">Dove il Giappone<br /><em>incontra il Piemonte</em></h2>
+        <p>
+          Da Jo Sushi ogni piatto è un viaggio. Portiamo ad Acqui Terme
+          il meglio della cucina giapponese: materie prime selezionate,
+          tecniche tradizionali e una cura maniacale per ogni dettaglio —
+          dalla scelta del riso alla presentazione finale.
+        </p>
+        <p>
+          Il nostro ambiente caldo e sofisticato ti accoglie per una cena
+          indimenticabile, che sia una serata romantica, una cena di lavoro
+          o un momento di puro piacere tra amici.
+        </p>
+        <a href="#menu" class="btn btn-gold">Esplora il menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ MENU AYCE ═══════════════════════ -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">All You Can Eat</p>
+        <h2 class="section-title">Il menu Jo Sushi</h2>
+        <p class="section-desc">
+          Un viaggio gastronomico illimitato attraverso i sapori del Giappone.
+          Ordina quanto vuoi, assapora senza limiti.
+        </p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="classico">Classico</button>
+        <button class="tab-btn" data-tab="premium">Premium</button>
+        <button class="tab-btn" data-tab="special">Special</button>
+      </div>
+
+      <!-- CLASSICO -->
+      <div class="tab-content active" id="tab-classico">
+        <div class="menu-grid">
+          <div class="menu-category">
+            <h3 class="cat-title"><span class="cat-num">01</span> Nigiri & Sashimi</h3>
+            <ul class="cat-items">
+              <li><span>Nigiri Salmone</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Nigiri Tonno</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Nigiri Branzino</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Sashimi Salmone (3 pz)</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Sashimi Tonno (3 pz)</span><span class="dots"></span><span>✓</span></li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h3 class="cat-title"><span class="cat-num">02</span> Hosomaki & Futomaki</h3>
+            <ul class="cat-items">
+              <li><span>Hosomaki Salmone</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Hosomaki Tonno</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Futomaki Vegetariano</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Futomaki Gamberi</span><span class="dots"></span><span>✓</span></li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h3 class="cat-title"><span class="cat-num">03</span> Uramaki</h3>
+            <ul class="cat-items">
+              <li><span>California Roll</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Spicy Tuna Roll</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Salmon Avocado</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Ebi Tempura Roll</span><span class="dots"></span><span>✓</span></li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h3 class="cat-title"><span class="cat-num">04</span> Antipasti & Zuppa</h3>
+            <ul class="cat-items">
+              <li><span>Edamame</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Gyoza (4 pz)</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Zuppa di Miso</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Insalata Wakame</span><span class="dots"></span><span>✓</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="menu-price-box">
+          <div class="price-card">
+            <p class="price-label">Pranzo</p>
+            <p class="price-value">€ 18,90</p>
+            <p class="price-note">a persona · min. 2 persone</p>
+          </div>
+          <div class="price-card featured">
+            <p class="price-label">Cena</p>
+            <p class="price-value">€ 24,90</p>
+            <p class="price-note">a persona · min. 2 persone</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PREMIUM -->
+      <div class="tab-content" id="tab-premium">
+        <div class="menu-grid">
+          <div class="menu-category">
+            <h3 class="cat-title"><span class="cat-num">05</span> Special Roll</h3>
+            <ul class="cat-items">
+              <li><span>Dragon Roll</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Rainbow Roll</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Volcano Roll</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Black Roll (nero di seppia)</span><span class="dots"></span><span>✓</span></li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h3 class="cat-title"><span class="cat-num">06</span> Tartare & Carpacci</h3>
+            <ul class="cat-items">
+              <li><span>Tartare di Salmone</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Tartare di Tonno</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Carpaccio di Branzino</span><span class="dots"></span><span>✓</span></li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h3 class="cat-title"><span class="cat-num">07</span> Gunkan & Temaki</h3>
+            <ul class="cat-items">
+              <li><span>Gunkan Salmone Tartare</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Gunkan Tobiko</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Temaki Salmone</span><span class="dots"></span><span>✓</span></li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h3 class="cat-title"><span class="cat-num">08</span> Dolci Giapponesi</h3>
+            <ul class="cat-items">
+              <li><span>Mochi al Cioccolato</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Mochi al Tè Verde</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Gelato al Tè Matcha</span><span class="dots"></span><span>✓</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="menu-price-box">
+          <div class="price-card">
+            <p class="price-label">Pranzo Premium</p>
+            <p class="price-value">€ 24,90</p>
+            <p class="price-note">a persona · min. 2 persone</p>
+          </div>
+          <div class="price-card featured">
+            <p class="price-label">Cena Premium</p>
+            <p class="price-value">€ 32,90</p>
+            <p class="price-note">a persona · min. 2 persone</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPECIAL -->
+      <div class="tab-content" id="tab-special">
+        <div class="menu-grid">
+          <div class="menu-category">
+            <h3 class="cat-title"><span class="cat-num">09</span> Wagyu & Luxury</h3>
+            <ul class="cat-items">
+              <li><span>Nigiri Wagyu Flambé</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Uni (riccio di mare)</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Oysters con ponzu</span><span class="dots"></span><span>✓</span></li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h3 class="cat-title"><span class="cat-num">10</span> Bevande Incluse</h3>
+            <ul class="cat-items">
+              <li><span>Tè Verde caldo/freddo</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Acqua naturale/frizzante</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Birra giapponese Asahi</span><span class="dots"></span><span>✓</span></li>
+              <li><span>Sake caldo/freddo</span><span class="dots"></span><span>✓</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="menu-price-box">
+          <div class="price-card featured">
+            <p class="price-label">Chef's Table</p>
+            <p class="price-value">€ 45,00</p>
+            <p class="price-note">a persona · solo su prenotazione</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ GALLERIA ═══════════════════════ -->
+  <section id="galleria" class="gallery-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Visuale</p>
+        <h2 class="section-title">Un assaggio<br /><em>con gli occhi</em></h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item large">
+          <div class="gallery-placeholder">
+            <span>Foto Piatto Principale</span>
+          </div>
+          <div class="gallery-overlay"><p>Nigiri Selection</p></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <span>Foto Piatto</span>
+          </div>
+          <div class="gallery-overlay"><p>Dragon Roll</p></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <span>Foto Locale</span>
+          </div>
+          <div class="gallery-overlay"><p>Il nostro locale</p></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <span>Foto Chef</span>
+          </div>
+          <div class="gallery-overlay"><p>Il maestro sushi</p></div>
+        </div>
+        <div class="gallery-item large-h">
+          <div class="gallery-placeholder">
+            <span>Foto Atmosfera</span>
+          </div>
+          <div class="gallery-overlay"><p>L'esperienza Jo Sushi</p></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-placeholder">
+            <span>Foto Bevande</span>
+          </div>
+          <div class="gallery-overlay"><p>Sake & Cocktail</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ TESTIMONIAL ═══════════════════════ -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Dicono di noi</p>
+        <h2 class="section-title">Esperienze <em>reali</em></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Il miglior sushi che abbia mai mangiato fuori dalle grandi città. Freschezza assoluta e un'atmosfera che ti catapulta direttamente in Giappone."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">M</div>
+            <div>
+              <strong>Marco R.</strong>
+              <span>Alessandria</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card featured">
+          <div class="stars">★★★★★</div>
+          <p>"L'All You Can Eat più buono e raffinato che esista in zona. Non si tratta di quantità, ma di qualità infinita. Il salmone freschissimo scioglie in bocca."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">L</div>
+            <div>
+              <strong>Laura M.</strong>
+              <span>Acqui Terme</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Ambiente elegante, personale cordiale e cibo eccezionale. Jo Sushi è diventato il nostro posto del cuore per le occasioni speciali."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">G</div>
+            <div>
+              <strong>Giovanni T.</strong>
+              <span>Ovada</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CONTATTI ═══════════════════════ -->
+  <section id="contatti" class="contact-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Vieni a trovarci</p>
+        <h2 class="section-title">Contatti &amp; <em>Prenotazioni</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="info-block">
+            <span class="info-icon">📍</span>
+            <div>
+              <h4>Dove siamo</h4>
+              <p>Via [indirizzo], Acqui Terme (AL)<br />Piemonte, Italia</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <span class="info-icon">📞</span>
+            <div>
+              <h4>Prenota telefonicamente</h4>
+              <p><a href="tel:+39XXXXXXXXXX">+39 XXX XXX XXXX</a></p>
+            </div>
+          </div>
+          <div class="info-block">
+            <span class="info-icon">🕐</span>
+            <div>
+              <h4>Orari</h4>
+              <p>
+                Lun–Ven: 12:00–14:30 / 19:00–22:30<br />
+                Sab–Dom: 12:00–15:00 / 19:00–23:00<br />
+                <em>Martedì: chiuso</em>
+              </p>
+            </div>
+          </div>
+          <div class="info-block">
+            <span class="info-icon">✉️</span>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:info@josushi-acquiterme.it">info@josushi-acquiterme.it</a></p>
+            </div>
+          </div>
+          <form class="contact-form">
+            <h3>Richiedi una prenotazione</h3>
+            <div class="form-row">
+              <input type="text" placeholder="Il tuo nome" required />
+              <input type="tel" placeholder="Telefono" required />
+            </div>
+            <div class="form-row">
+              <input type="date" required />
+              <select>
+                <option value="">N° persone</option>
+                <option>2</option><option>3</option><option>4</option>
+                <option>5</option><option>6+</option>
+              </select>
+            </div>
+            <textarea placeholder="Note particolari (allergie, occasioni speciali...)" rows="3"></textarea>
+            <button type="submit" class="btn btn-gold btn-full">Invia richiesta</button>
+          </form>
+        </div>
+        <div class="map-wrap">
+          <iframe
+            title="Posizione Jo Sushi Acqui Terme"
+            src="https://maps.google.com/maps?q=Acqui+Terme,+Alessandria,+Italy&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-jo">JO</span><span class="logo-sushi">SUSHI</span>
+        <p>L'arte del sushi ad Acqui Terme</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#galleria">Galleria</a>
+        <a href="#contatti">Contatti</a>
+      </div>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram" class="social-btn">IG</a>
+        <a href="#" aria-label="Facebook" class="social-btn">FB</a>
+        <a href="#" aria-label="TripAdvisor" class="social-btn">TA</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Jo Sushi Acqui Terme — P.IVA XXXXXXXX — <a href="#">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // ─── Navbar scroll ───
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // ─── Hamburger ───
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        navLinks.classList.remove('open');
+      });
+    });
+
+    // ─── Menu tabs ───
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // ─── Scroll reveal ───
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.menu-category, .gallery-item, .testimonial-card, .info-block, .about-img-wrap, .about-text').forEach(el => {
+      el.classList.add('fade-up');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
